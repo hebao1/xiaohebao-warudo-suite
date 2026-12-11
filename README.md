@@ -1,10 +1,10 @@
-# 小荷包 Warudo 整合版
+# 小荷包 Warudo轮盘插件
 
 轮盘、桌宠、角色互动与特殊滤镜的通用功能整合包，不含个人角色和场景。
 
 ## 下载与安装
 
-前往 [正式发布页](https://github.com/hebao1/xiaohebao-warudo-suite/releases/latest) 下载 `Xiaohebao-Warudo-v1.0.5-win-x64.zip`。完整解压后运行“开始安装.exe”，选择包含 Warudo.exe 的文件夹。安装前请保存场景并退出 Warudo、编辑器、轮盘与桌宠（从托盘菜单退出轮盘）。后台功能助手 SuiteLauncher.exe 和配套服务由安装器自动关闭并恢复。
+前往 [正式发布页](https://github.com/hebao1/xiaohebao-warudo-suite/releases/latest) 下载最新版 Windows x64 安装包（ZIP）。完整解压后运行“开始安装.exe”，选择包含 Warudo.exe 的文件夹。安装前请保存场景并退出 Warudo、编辑器、轮盘与桌宠（从托盘菜单退出轮盘）。后台功能助手 SuiteLauncher.exe 和配套服务由安装器自动关闭并恢复。
 
 安装完成后载入自己的角色，在 Mod 管理器 → Warudo轮盘 点击“一键添加小荷包功能资源”。`Ctrl+Alt+Space` 呼出轮盘。设置内有图文教程、性能参考和角色使用要求。
 
